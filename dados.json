@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T06:59:07.006Z",
+ "atualizado": "2026-12-03T11:41:22.846Z",
  "inicio": "2026-11-15T20:41:16.233Z",
  "anuncios": [
   {
@@ -13,6 +13,18 @@
    "oferta": true,
    "primeiraVez": "2026-11-28T17:34:17.105Z",
    "ytChecado": 1795887257105
+  },
+  {
+   "id": "SfCY",
+   "anunciante": "Apple iPhone",
+   "titulo": "Just My Friend",
+   "agencia": "TBWA\\Chiat\\Day",
+   "categoria": "Tecnologia e telecom",
+   "video": "https://videos-cdn.ispot.tv/ad/f33b/SfCY-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SfCY/apple-iphone-18-pro-max-just-my-friend-song-by-jordan-patterson",
+   "oferta": false,
+   "primeiraVez": "2026-12-02T06:56:48.531Z",
+   "ytChecado": 1796194608531
   },
   {
    "id": "SOMS",
@@ -29,83 +41,16 @@
    "ytRevisado": true
   },
   {
-   "id": "S2dk",
-   "anunciante": "Verizon",
-   "titulo": "Mailroom: Apple Bundle",
-   "agencia": "Ogilvy",
-   "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/a018/S2dk-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S2dk/verizon-mailroom-apple-bundle-featuring-martin-short",
-   "oferta": false,
-   "primeiraVez": "2026-11-17T18:36:21.617Z",
-   "ytChecado": 1796194608531
-  },
-  {
-   "id": "S6Sn",
-   "anunciante": "Amazon",
-   "titulo": "Holidays: Joy Delivered",
-   "agencia": "Amazon In-House",
-   "categoria": "Varejo",
-   "video": "https://videos-cdn.ispot.tv/ad/96b8/S6Sn-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S6Sn/amazon-holidays-joy-delivered",
-   "oferta": false,
-   "primeiraVez": "2026-11-25T19:18:30.014Z",
-   "ytChecado": 1795634310014,
-   "yt": "NnHAupLbDfY",
-   "ytTitulo": "Joy Delivered | Amazon Christmas Ad",
-   "ytCanal": "Amazon.co.uk",
-   "ytRevisado": true
-  },
-  {
-   "id": "S6SP",
-   "anunciante": "AT&T Wireless",
-   "titulo": "Gremlins",
+   "id": "S6zF",
+   "anunciante": "YouTube TV",
+   "titulo": "Time Is Running Out",
    "agencia": "",
-   "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/fc9f/S6SP-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S6SP/at-and-t-wireless-gremlins",
+   "categoria": "Entretenimento",
+   "video": "https://videos-cdn.ispot.tv/ad/9f73/S6zF-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/S6zF/youtube-tv-nfl-sunday-ticket-time-is-running-out",
    "oferta": false,
-   "primeiraVez": "2026-11-30T22:38:00.942Z",
-   "ytChecado": 1796078280942,
-   "yt": "0PePR-TVhbA",
-   "ytTitulo": "AT&T x Gremlins Commercial (2026)",
-   "ytCanal": "ZHENG WEN",
-   "ytRevisado": true
-  },
-  {
-   "id": "S5be",
-   "anunciante": "The Home Depot",
-   "titulo": "Make the Right Call",
-   "agencia": "",
-   "categoria": "Varejo",
-   "video": "https://videos-cdn.ispot.tv/ad/200c/S5be-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S5be/the-home-depot-make-the-right-call-featuring-nick-saban",
-   "oferta": false,
-   "primeiraVez": "2026-11-23T21:27:08.818Z",
-   "ytChecado": 1796194608531
-  },
-  {
-   "id": "S66Z",
-   "anunciante": "Amazon",
-   "titulo": "Holidays: Cat Tree: Up to 45% Off",
-   "agencia": "Berlin Cameron United ... Agency , Initiative ... Media Agency , Wongdoody",
-   "categoria": "Varejo",
-   "video": "https://videos-cdn.ispot.tv/ad/e7d2/S66Z-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S66Z/amazon-black-friday-week-holidays-cat-tree-up-to-45-off",
-   "oferta": true,
-   "primeiraVez": "2026-11-23T21:27:08.818Z",
-   "ytChecado": 1796078280942
-  },
-  {
-   "id": "Sb0v",
-   "anunciante": "T-Mobile",
-   "titulo": "T-Mix Wake Up Call",
-   "agencia": "Highdive",
-   "video": "https://videos-cdn.ispot.tv/ad/f622/Sb0v-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/Sb0v",
-   "ytChecado": 1796194608531,
-   "oferta": false,
-   "primeiraVez": "2026-11-15T20:41:16.233Z"
+   "primeiraVez": "2026-11-27T19:00:12.631Z",
+   "ytChecado": 1795806012631
   },
   {
    "id": "BFA3",
@@ -124,165 +69,225 @@
    "ytRevisado": true
   },
   {
-   "id": "SfzP",
-   "anunciante": "OpenAI",
-   "titulo": "Make Your Day Move",
+   "id": "STNt",
+   "anunciante": "Hyundai",
+   "titulo": "Holidays: Rose' [T2]",
+   "agencia": "Innocean ... Agency , Innocean",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/abd9/STNt-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/STNt/hyundai-getaway-sales-event-holidays-rose-t2",
+   "oferta": false,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
+  },
+  {
+   "id": "S59u",
+   "anunciante": "Chevrolet",
+   "titulo": "Some Jobs Demand More' [T1]",
+   "agencia": "Carat ... Media Agency , Commonwealth//McCann",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/503a/S59u-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/S59u/chevrolet-silverado-hd-some-jobs-demand-more-t1",
+   "oferta": false,
+   "primeiraVez": "2026-11-21T16:48:31.772Z",
+   "ytChecado": 1796297936392
+  },
+  {
+   "id": "Sfmc",
+   "anunciante": "NFL Shop",
+   "titulo": "Cyber Week Savings:That Fit's Cold",
    "agencia": "",
-   "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/8009/SfzP-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SfzP/openai-chatgpt-make-your-day-move-song-by-phil-philips-and-the-twilights",
-   "oferta": false,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531,
-   "yt": "DLV3XRdJAog",
-   "ytTitulo": "Make your day move | with ChatGPT",
-   "ytCanal": "OpenAI"
+   "categoria": "Moda e calçados",
+   "video": "https://videos-cdn.ispot.tv/ad/4324/Sfmc-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/Sfmc/nfl-shop-cyber-week-savingsthat-fits-cold-featuring-dion-dawkins-song-by-zoi",
+   "oferta": true,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
   },
   {
-   "id": "5MOs",
-   "anunciante": "Marshalls",
-   "titulo": "Holidays: Travel Far and Wide",
-   "agencia": "Mindshare ... Media Agency , Wieden+Kennedy",
-   "categoria": "Varejo",
-   "video": "https://videos-cdn.ispot.tv/ad/d649/5MOs-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/5MOs/marshalls-travel-far-and-wide-song-by-madonna",
-   "oferta": false,
-   "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1796194608531
-  },
-  {
-   "id": "Sqkk",
+   "id": "SqZ0",
    "anunciante": "Walmart",
-   "titulo": "A Who Knew Carol: Top Brand Gifts",
+   "titulo": "A Who Knew Carol",
    "agencia": "",
    "categoria": "Varejo",
-   "video": "https://videos-cdn.ispot.tv/ad/d5d6/Sqkk-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/Sqkk/walmart-a-who-knew-carol-top-brand-gifts-featuring-walton-goggins",
+   "video": "https://videos-cdn.ispot.tv/ad/d324/SqZ0-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SqZ0/walmart-a-who-knew-carol-featuring-walton-goggins-stephanie-beatriz",
    "oferta": false,
-   "primeiraVez": "2026-11-18T18:06:15.201Z",
-   "ytChecado": 1795025175201,
-   "yt": "50KOSRh1aPY",
-   "ytTitulo": "WALMART COMMERCIAL 2025 | WALMART TOP BRAND GIFTS | WHO KNEW? CHRISTMAS: THURSDAY, DECEMBER 25, 2025",
-   "ytCanal": "COMMENT ON COMMERCIALS 3",
-   "ytRevisado": true
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392,
+   "yt": "ceaj_n78RYU",
+   "ytTitulo": "Walmart Presents: A Who Knew Carol",
+   "ytCanal": "Walmart"
   },
   {
-   "id": "SVMS",
-   "anunciante": "FreeCash",
-   "titulo": "New Smartwatch",
+   "id": "SAz9",
+   "anunciante": "Amazon Web Services",
+   "titulo": "Whole Different Game",
    "agencia": "",
    "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/5d6c/SVMS-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SVMS/freecash-new-smartwatch",
+   "video": "https://videos-cdn.ispot.tv/ad/4727/SAz9-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SAz9/amazon-web-services-whole-different-game-featuring-marshawn-lynch",
    "oferta": false,
-   "primeiraVez": "2026-11-29T17:53:17.741Z",
-   "ytChecado": 1795974797741,
-   "yt": "wlNv3A4lPuM",
-   "ytTitulo": "FreeCash New Smartwatch commercial 2026",
-   "ytCanal": "EssexHopkins468",
-   "ytRevisado": true
+   "primeiraVez": "2026-11-19T18:18:39.864Z",
+   "ytChecado": 1795719702005
   },
   {
-   "id": "gKKU",
-   "anunciante": "Warner Bros.",
-   "titulo": "Dune: Part Three TV Movie Trailer",
-   "agencia": "MediaCom ... Agency , Clever Creative",
-   "categoria": "Entretenimento",
-   "video": "https://videos-cdn.ispot.tv/ad/accb/gKKU-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/gKKU/dune-part-three-movie-trailer",
-   "oferta": false,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531,
-   "yt": "PaxCyyEp59M",
-   "ytTitulo": "Dune: Part Three | Dune Insider Screenings | Tickets on Sale",
-   "ytCanal": "Warner Bros."
-  },
-  {
-   "id": "SfJi",
-   "anunciante": "Amazon",
-   "titulo": "Holidays: Cat Tree: Up to 45% Off",
-   "agencia": "Berlin Cameron United ... Agency , Initiative ... Media Agency , Wongdoody",
-   "categoria": "Varejo",
-   "video": "https://videos-cdn.ispot.tv/ad/cb0d/SfJi-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SfJi/amazon-cyber-monday-holidays-cat-tree-up-to-45-off",
-   "oferta": true,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531
-  },
-  {
-   "id": "S5em",
-   "anunciante": "Google Gemini",
-   "titulo": "Keep Projects Moving",
+   "id": "g0Nb",
+   "anunciante": "Zepbound",
+   "titulo": "Medicare Open Doors",
    "agencia": "",
-   "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/ec69/S5em-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S5em/google-gemini-keep-projects-moving",
+   "categoria": "Farmacêutico",
+   "video": "https://videos-cdn.ispot.tv/ad/37c6/g0Nb-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/g0Nb/zepbound-spent-a-lifetime-opening-doors",
    "oferta": false,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531,
-   "yt": "u2Ct6j7_Fvk",
-   "ytTitulo": "Keep Projects Moving in the Background with Tasks in Gemini",
-   "ytCanal": "Google Gemini"
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
   },
   {
-   "id": "SfCY",
-   "anunciante": "Apple iPhone",
-   "titulo": "Just My Friend",
-   "agencia": "TBWA\\Chiat\\Day",
+   "id": "S2dk",
+   "anunciante": "Verizon",
+   "titulo": "Mailroom: Apple Bundle",
+   "agencia": "Ogilvy",
    "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/f33b/SfCY-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SfCY/apple-iphone-18-pro-max-just-my-friend-song-by-jordan-patterson",
+   "video": "https://videos-cdn.ispot.tv/ad/a018/S2dk-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/S2dk/verizon-mailroom-apple-bundle-featuring-martin-short",
    "oferta": false,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531
-  },
-  {
-   "id": "Sf3L",
-   "anunciante": "Peacock TV",
-   "titulo": "Dig",
-   "agencia": "",
-   "categoria": "Entretenimento",
-   "video": "https://videos-cdn.ispot.tv/ad/909b/Sf3L-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/Sf3L/peacock-tv-dig",
-   "oferta": false,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531
-  },
-  {
-   "id": "Sbau",
-   "anunciante": "NordVPN",
-   "titulo": "Black Friday: Can You Dig It",
-   "agencia": "",
-   "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/59e5/Sbau-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/Sbau/nordvpn-black-friday-can-you-dig-it-featuring-shaquille-oneal",
-   "oferta": true,
    "primeiraVez": "2026-11-17T18:36:21.617Z",
    "ytChecado": 1796194608531
   },
   {
-   "id": "STZf",
-   "anunciante": "Amazon Prime Video",
-   "titulo": "2026 NBA Cup",
+   "id": "Sfua",
+   "anunciante": "Amazon Web Services",
+   "titulo": "Next Gen Stats: Zone Coverage",
    "agencia": "",
-   "categoria": "Entretenimento",
-   "video": "https://videos-cdn.ispot.tv/ad/35f3/STZf-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/STZf/amazon-prime-video-2026-nba-cup",
+   "categoria": "Tecnologia e telecom",
+   "video": "https://videos-cdn.ispot.tv/ad/bb44/Sfua-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/Sfua/amazon-web-services-next-gen-stats-zone-coverage-featuring-cris-collinsworth",
    "oferta": false,
-   "primeiraVez": "2026-12-02T06:56:48.531Z",
-   "ytChecado": 1796194608531
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
   },
   {
-   "id": "S6zF",
-   "anunciante": "YouTube TV",
-   "titulo": "Time Is Running Out",
+   "id": "Sfei",
+   "anunciante": "Foundayo",
+   "titulo": "Holidays: House Rules",
    "agencia": "",
-   "categoria": "Entretenimento",
-   "video": "https://videos-cdn.ispot.tv/ad/9f73/S6zF-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S6zF/youtube-tv-nfl-sunday-ticket-time-is-running-out",
+   "categoria": "Farmacêutico",
+   "video": "https://videos-cdn.ispot.tv/ad/d4b5/Sfei-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/Sfei/foundayo-holidays-house-rules-featuring-martha-stewart",
    "oferta": false,
-   "primeiraVez": "2026-11-27T19:00:12.631Z",
-   "ytChecado": 1795806012631
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
+  },
+  {
+   "id": "S2iC",
+   "anunciante": "Progressive",
+   "titulo": "Dr. Rick: Gift",
+   "agencia": "",
+   "categoria": "Seguros",
+   "video": "https://videos-cdn.ispot.tv/ad/f3e0/S2iC-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/S2iC/progressive-dr-rick-gift",
+   "oferta": false,
+   "primeiraVez": "2026-11-16T19:37:44.221Z",
+   "ytChecado": 1795469228818,
+   "yt": "vwGU9DwVcug",
+   "ytTitulo": "Dr. Rick | Gift | Progressive Insurance Commercial",
+   "ytCanal": "Progressive Insurance",
+   "ytRevisado": true
+  },
+  {
+   "id": "S1Jw",
+   "anunciante": "Taco Bell",
+   "titulo": "Flamin' Hot",
+   "agencia": "",
+   "categoria": "Restaurantes",
+   "video": "https://videos-cdn.ispot.tv/ad/a3af/S1Jw-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/S1Jw/taco-bell-luxe-value-meal-flamin-hot",
+   "oferta": false,
+   "primeiraVez": "2026-11-19T18:18:39.864Z",
+   "ytChecado": 1795112319864,
+   "yt": "xyQFO6Q1TCE",
+   "ytTitulo": "Taco Bell Flamin' Hot Doritos Locos Tacos Commercial ",
+   "ytCanal": "Chris Martineau",
+   "ytRevisado": true
+  },
+  {
+   "id": "SAGO",
+   "anunciante": "U.S. Bank",
+   "titulo": "Greatness' Feautring Christian McCaffrey",
+   "agencia": "Carmichael Lynch",
+   "categoria": "Negócios e jurídico",
+   "video": "https://videos-cdn.ispot.tv/ad/33b6/SAGO-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SAGO/us-bank-greatness-feautring-christian-mccaffrey",
+   "oferta": false,
+   "primeiraVez": "2026-11-25T19:18:30.014Z",
+   "ytChecado": 1796297936392
+  },
+  {
+   "id": "T2d2",
+   "anunciante": "Capital One",
+   "titulo": "Savor Card: Cash Back Kitchen",
+   "agencia": "",
+   "video": "https://videos-cdn.ispot.tv/ad/602e/T2d2-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/T2d2",
+   "ytChecado": 1794774359409,
+   "yt": "hOrYFU4r_G8",
+   "ytTitulo": "Savor Card - Cash Back Kitchen :30 | Capital One",
+   "ytCanal": "Capital One",
+   "oferta": false,
+   "primeiraVez": "2026-11-15T20:41:16.233Z",
+   "ytRevisado": true
+  },
+  {
+   "id": "STu4",
+   "anunciante": "Chevrolet",
+   "titulo": "Holidays Start With Chevy' [T2]",
+   "agencia": "Carat ... Media Agency , Commonwealth//McCann",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/c6b5/STu4-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/STu4/chevrolet-red-tag-holidays-start-with-chevy-t2",
+   "oferta": false,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392,
+   "yt": "sD5KY-50EYM",
+   "ytTitulo": "Holiday Chevy 2023",
+   "ytCanal": "Paul Masse Chevrolet, Inc."
+  },
+  {
+   "id": "SdHa",
+   "anunciante": "Hyundai",
+   "titulo": "Little Warrior' [T1]",
+   "agencia": "",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/aa5c/SdHa-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SdHa/hyundai-little-warrior-t1",
+   "oferta": false,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
+  },
+  {
+   "id": "gtmI",
+   "anunciante": "Toyota",
+   "titulo": "People Are the Destination' [T1]",
+   "agencia": "",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/8b86/gtmI-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/gtmI/toyota-people-are-the-destination-t1",
+   "oferta": false,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
+  },
+  {
+   "id": "Sfrp",
+   "anunciante": "Nationwide Insurance",
+   "titulo": "Paintin' Manning: Football Field",
+   "agencia": "",
+   "categoria": "Seguros",
+   "video": "https://videos-cdn.ispot.tv/ad/ed5a/Sfrp-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/Sfrp/nationwide-insurance-paintin-manning-football-field-featuring-peyton-manning",
+   "oferta": false,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392
   },
   {
    "id": "6oVv",
@@ -329,6 +334,18 @@
    "ytRevisado": true
   },
   {
+   "id": "S5Vs",
+   "anunciante": "Burger King",
+   "titulo": "Fix My BK",
+   "agencia": "PHD USA ... Media Agency , OKRP",
+   "categoria": "Restaurantes",
+   "video": "https://videos-cdn.ispot.tv/ad/eda6/S5Vs-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/S5Vs/burger-king-fix-my-bk",
+   "oferta": false,
+   "primeiraVez": "2026-11-25T19:18:30.014Z",
+   "ytChecado": 1796297936392
+  },
+  {
    "id": "SOjQ",
    "anunciante": "USAA",
    "titulo": "Grandma",
@@ -357,28 +374,35 @@
    "ytChecado": 1796078280942
   },
   {
-   "id": "S5Vs",
-   "anunciante": "Burger King",
-   "titulo": "Fix My BK",
-   "agencia": "PHD USA ... Media Agency , OKRP",
-   "categoria": "Restaurantes",
-   "video": "https://videos-cdn.ispot.tv/ad/eda6/S5Vs-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S5Vs/burger-king-fix-my-bk",
-   "oferta": false,
-   "primeiraVez": "2026-11-25T19:18:30.014Z",
-   "ytChecado": 1795634310014
+   "id": "SfsJ",
+   "anunciante": "Lowe's",
+   "titulo": "Black Friday Deals Are On",
+   "agencia": "BBDO ... Agency , BBDO",
+   "categoria": "Varejo",
+   "video": "https://videos-cdn.ispot.tv/ad/d50b/SfsJ-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SfsJ/lowes-black-friday-deals-are-on",
+   "oferta": true,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392,
+   "yt": "WrH42GI5B48",
+   "ytTitulo": "Lowe's  Commercial 2025 - (USA) | Shop Early Black Friday Deals ",
+   "ytCanal": "SN®"
   },
   {
-   "id": "SYxQ",
-   "anunciante": "Ascendis Pharma",
-   "titulo": "I'm Fine",
+   "id": "SVMS",
+   "anunciante": "FreeCash",
+   "titulo": "New Smartwatch",
    "agencia": "",
-   "categoria": "Farmacêutico",
-   "video": "https://videos-cdn.ispot.tv/ad/7016/SYxQ-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SYxQ/ascendis-pharma-im-fine",
+   "categoria": "Tecnologia e telecom",
+   "video": "https://videos-cdn.ispot.tv/ad/5d6c/SVMS-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SVMS/freecash-new-smartwatch",
    "oferta": false,
-   "primeiraVez": "2026-11-22T17:10:34.568Z",
-   "ytChecado": 1795974797741
+   "primeiraVez": "2026-11-29T17:53:17.741Z",
+   "ytChecado": 1795974797741,
+   "yt": "wlNv3A4lPuM",
+   "ytTitulo": "FreeCash New Smartwatch commercial 2026",
+   "ytCanal": "EssexHopkins468",
+   "ytRevisado": true
   },
   {
    "id": "S5Da",
@@ -486,7 +510,7 @@
    "ispot": "https://www.ispot.tv/ad/SbcT/collars-and-co-holiday-sale-ricky-free-sweater",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SbcZ",
@@ -498,7 +522,7 @@
    "ispot": "https://www.ispot.tv/ad/SbcZ/collars-and-co-holiday-sale-more-than-horsepower-free-sweater",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "Sb3m",
@@ -522,7 +546,7 @@
    "ispot": "https://www.ispot.tv/ad/Sb3y/collars-and-co-holiday-sale-tim-dress-collar-polo-free-sweater",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SIv5",
@@ -534,7 +558,7 @@
    "ispot": "https://www.ispot.tv/ad/SIv5/ariat-saddle-to-city",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "g954",
@@ -546,7 +570,7 @@
    "ispot": "https://www.ispot.tv/ad/g954/dicks-sporting-goods-vrst-nice-pants",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "gUSF",
@@ -558,7 +582,7 @@
    "ispot": "https://www.ispot.tv/ad/gUSF/dsg-garage-song-by-tom-petty",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "g4Pu",
@@ -614,7 +638,7 @@
    "ispot": "https://www.ispot.tv/ad/B42H/grown-brilliance-soon",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "B0Cr",
@@ -626,7 +650,7 @@
    "ispot": "https://www.ispot.tv/ad/B0Cr/skechers-hands-free-slip-ins-holidays-expert-gift-giver-featuring-howie-mandel",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "B0R7",
@@ -638,7 +662,7 @@
    "ispot": "https://www.ispot.tv/ad/B0R7/bylt-basics-holidays-impact-featuring-rob-gronkowski",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "BJXO",
@@ -650,7 +674,7 @@
    "ispot": "https://www.ispot.tv/ad/BJXO/rhoback-black-friday-sale-the-gift-of-performance-and-style",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "BsGJ",
@@ -1333,6 +1357,21 @@
    "ytChecado": 1796078280942
   },
   {
+   "id": "Sqvx",
+   "anunciante": "Rapid Radios",
+   "titulo": "Crossover",
+   "agencia": "",
+   "categoria": "Tecnologia e telecom",
+   "video": "https://videos-cdn.ispot.tv/ad/d550/Sqvx-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/Sqvx/rapid-radios-crossover",
+   "oferta": false,
+   "primeiraVez": "2026-12-03T11:38:56.392Z",
+   "ytChecado": 1796297936392,
+   "yt": "T-1WU-DvqEc",
+   "ytTitulo": "The Crossover | Rapid Radios",
+   "ytCanal": "Rapid Radios"
+  },
+  {
    "id": "SOxS",
    "anunciante": "Muse (AI)",
    "titulo": "Focus on the Race",
@@ -1531,18 +1570,6 @@
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
    "ytChecado": 1795806012631
-  },
-  {
-   "id": "SIeH",
-   "anunciante": "Spectrum",
-   "titulo": "Never Miss: MLB",
-   "agencia": "Horizon Media, Inc. ... Media Agency , VCCP",
-   "categoria": "Tecnologia e telecom",
-   "video": "https://videos-cdn.ispot.tv/ad/304d/SIeH-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SIeH/spectrum-never-miss-mlb",
-   "oferta": false,
-   "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1796194608531
   },
   {
    "id": "S63z",
@@ -1906,7 +1933,7 @@
    "ispot": "https://www.ispot.tv/ad/S2NI/kineon-move-what-moves-you-save-200",
    "oferta": true,
    "primeiraVez": "2026-11-25T19:18:30.014Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SbIr",
@@ -2290,7 +2317,7 @@
    "ispot": "https://www.ispot.tv/ad/SoXX/opendoor-price-reduced",
    "oferta": true,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795469228818
+   "ytChecado": 1796297936392
   },
   {
    "id": "SoXH",
@@ -2582,7 +2609,7 @@
    "ispot": "https://www.ispot.tv/ad/StHe/ethos-boomer-and-gunnar-esiason-testimonial-future",
    "oferta": false,
    "primeiraVez": "2026-11-17T18:36:21.617Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "StHX",
@@ -2805,7 +2832,7 @@
    "ispot": "https://www.ispot.tv/ad/S2Za/tennis-express-flash-sale-select-shoes-bags-and-more",
    "oferta": false,
    "primeiraVez": "2026-11-16T19:37:44.221Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SqLD",
@@ -3081,7 +3108,7 @@
    "ispot": "https://www.ispot.tv/ad/S2q4/zepbound-weight-management-48-lbs",
    "oferta": false,
    "primeiraVez": "2026-11-16T19:37:44.221Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "S278",
@@ -3129,7 +3156,7 @@
    "ispot": "https://www.ispot.tv/ad/SbgA/ro-sardine-diet-featuring-charles-barkley",
    "oferta": false,
    "primeiraVez": "2026-11-17T18:36:21.617Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SbAl",
@@ -4021,7 +4048,7 @@
    "ispot": "https://www.ispot.tv/ad/Sbry/walgreens-ahora-y-siempre-da-festivo-spanish",
    "oferta": false,
    "primeiraVez": "2026-11-18T18:06:15.201Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SbGy",
@@ -4137,7 +4164,7 @@
    "ispot": "https://www.ispot.tv/ad/SqCT/sephora-at-kohls-sephora-savings-event-mam-kohls-sephora-spanish",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SqC1",
@@ -4177,7 +4204,7 @@
    "ispot": "https://www.ispot.tv/ad/SOmv/kohls-mam-kohls-brand-holiday-north-kohls-spanish",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SOay",
@@ -4285,7 +4312,7 @@
    "ispot": "https://www.ispot.tv/ad/SbAI/expedia-going-places-ski",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SbA7",
@@ -4309,7 +4336,7 @@
    "ispot": "https://www.ispot.tv/ad/SOYD/hilton-hotels-time-machine",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "St9n",
@@ -4321,7 +4348,7 @@
    "ispot": "https://www.ispot.tv/ad/St9n/hilton-hotels-secret-society",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "Sn7f",
@@ -4433,7 +4460,7 @@
    "ispot": "https://www.ispot.tv/ad/gcNA/expedia-las-vacaciones-de-los-montemayor-spanish",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "g3xA",
@@ -4473,7 +4500,7 @@
    "ispot": "https://www.ispot.tv/ad/guT0/expedia-bundle-it-all-suitcase",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "gyCp",
@@ -4572,7 +4599,8 @@
    "ytChecado": 1796194608531,
    "yt": "WxfDwuSNI7Q",
    "ytTitulo": "Ford \"TANK \" vs Chevy \"Main Event\"",
-   "ytCanal": "fordal100"
+   "ytCanal": "fordal100",
+   "ytRevisado": true
   },
   {
    "id": "S6Hv",
@@ -4596,7 +4624,7 @@
    "ispot": "https://www.ispot.tv/ad/S5wO/2027-volkswagen-atlas-espacio-para-tenerlo-todo-cancin-de-lou-rawls-spanish-t1",
    "oferta": false,
    "primeiraVez": "2026-11-18T18:06:15.201Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "S1cV",
@@ -4623,34 +4651,6 @@
    "ytChecado": 1796078280942
   },
   {
-   "id": "S2ee",
-   "anunciante": "Jeep",
-   "titulo": "Holidays: Take on Jeep Country' [T2]",
-   "agencia": "DDB",
-   "categoria": "Automotivo",
-   "video": "https://videos-cdn.ispot.tv/ad/f933/S2ee-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/S2ee/jeep-big-finish-sales-event-holidays-take-on-jeep-country-t2",
-   "oferta": false,
-   "primeiraVez": "2026-11-21T16:48:31.772Z",
-   "ytChecado": 1795279711772,
-   "yt": "yUIEUFYgjNA",
-   "ytTitulo": "This is Jeep® Country",
-   "ytCanal": "Jeep",
-   "ytRevisado": true
-  },
-  {
-   "id": "SbS5",
-   "anunciante": "Volkswagen",
-   "titulo": "Lugar para sobresalir' canci&oacute;n de Soul Blenders [T2]",
-   "agencia": "PHD USA ... Media Agency , Johannes Leonardo ... Agency , Johannes Leonardo",
-   "categoria": "Automotivo",
-   "video": "https://videos-cdn.ispot.tv/ad/d87d/SbS5-video-sm.mp4",
-   "ispot": "https://www.ispot.tv/ad/SbS5/2027-volkswagen-atlas-lugar-para-sobresalir-cancin-de-soul-blenders-spanish-t2",
-   "oferta": false,
-   "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
-  },
-  {
    "id": "SOsi",
    "anunciante": "Jeep",
    "titulo": "Jeep Country: Relentless Spirit' [T2]",
@@ -4660,7 +4660,7 @@
    "ispot": "https://www.ispot.tv/ad/SOsi/2026-jeep-grand-cherokee-jeep-country-relentless-spirit-t2",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "StsU",
@@ -4712,7 +4712,7 @@
    "ispot": "https://www.ispot.tv/ad/SZze/jeep-drive-into-fall-sales-event-its-fall-cherokee-t2",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "So43",
@@ -4804,7 +4804,7 @@
    "ispot": "https://www.ispot.tv/ad/Sols/2026-nissan-pathfinder-kid-gauntlet-song-by-electric-light-orchestra-t2",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SoD8",
@@ -4828,7 +4828,7 @@
    "ispot": "https://www.ispot.tv/ad/SoZs/jeep-drive-into-fall-sales-event-its-fall-wrangler-and-gladiator-t2",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SIvT",
@@ -4840,7 +4840,7 @@
    "ispot": "https://www.ispot.tv/ad/SIvT/2026-cadillac-optiq-leaving-the-city-t2",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SIP2",
@@ -4852,7 +4852,7 @@
    "ispot": "https://www.ispot.tv/ad/SIP2/autozone-get-moving",
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
-   "ytChecado": 1795634310014
+   "ytChecado": 1796297936392
   },
   {
    "id": "SI02",
@@ -4865,6 +4865,34 @@
    "oferta": false,
    "primeiraVez": "2026-11-15T20:41:16.233Z",
    "ytChecado": 1795974797741
+  },
+  {
+   "id": "SI0o",
+   "anunciante": "WeatherTech",
+   "titulo": "Impact Liner: Earl and Bear",
+   "agencia": "",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/28dd/SI0o-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SI0o/weathertech-impact-liner-earl-and-bear",
+   "oferta": false,
+   "primeiraVez": "2026-11-15T20:41:16.233Z",
+   "ytChecado": 1795974797741
+  },
+  {
+   "id": "SIeW",
+   "anunciante": "Hyundai",
+   "titulo": "Epic Mission",
+   "agencia": "Innocean ... Agency , Innocean",
+   "categoria": "Automotivo",
+   "video": "https://videos-cdn.ispot.tv/ad/3c54/SIeW-video-sm.mp4",
+   "ispot": "https://www.ispot.tv/ad/SIeW/2026-hyundai-palisade-epic-mission-featuring-john-krasinski-t2",
+   "oferta": false,
+   "primeiraVez": "2026-11-15T20:41:16.233Z",
+   "ytChecado": 1794940581617,
+   "yt": "tzGCo3O6Xac",
+   "ytTitulo": "John Krasinski’s Epic Mission in the All-New Hyundai PALISADE Hybrid",
+   "ytCanal": "HyundaiUSA",
+   "ytRevisado": true
   }
  ]
 }
