@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T04:22:49.595Z",
+ "atualizado": "2026-12-16T19:28:56.172Z",
  "inicio": "2026-11-15T20:41:16.233Z",
  "anuncios": [
   {
@@ -159,7 +159,8 @@
    "ytChecado": 1797394854844,
    "yt": "6DPaNzHxq-w",
    "ytTitulo": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
-   "ytCanal": "Apple"
+   "ytCanal": "Apple",
+   "ytRevisado": true
   },
   {
    "id": "SBO1",
@@ -251,7 +252,8 @@
    "ytChecado": 1797394854844,
    "yt": "X0cCsHVAZ_8",
    "ytTitulo": "The First-Ever TZ: Notification Melody | Lexus",
-   "ytCanal": "Lexus"
+   "ytCanal": "Lexus",
+   "ytRevisado": true
   },
   {
    "id": "SAtz",
@@ -1513,7 +1515,8 @@
    "ytChecado": 1797394854844,
    "yt": "QSkLCZtkSR0",
    "ytTitulo": "iPhone 16 Pro - $1000 Off - No Trade-in Required",
-   "ytCanal": "Boost Mobile"
+   "ytCanal": "Boost Mobile",
+   "ytRevisado": true
   },
   {
    "id": "SonV",
